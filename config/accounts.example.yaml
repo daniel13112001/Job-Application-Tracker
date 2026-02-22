@@ -1,0 +1,23 @@
+accounts:
+  - name: personal-gmail
+    provider: gmail
+    email: yourname@gmail.com
+    password_env: GMAIL_PERSONAL_APP_PASSWORD
+    folders:
+      - INBOX
+
+  - name: work-gmail
+    provider: gmail
+    email: yourname.work@gmail.com
+    password_env: GMAIL_WORK_APP_PASSWORD
+    folders:
+      - INBOX
+
+  - name: personal-outlook
+    provider: outlook
+    email: yourname@outlook.com
+    password_env: OUTLOOK_PERSONAL_APP_PASSWORD
+    # For Microsoft 365, you may prefer imap_host: outlook.office365.com
+    # imap_host: outlook.office365.com
+    folders:
+      - INBOX
